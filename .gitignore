@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+build/
+dist/
+# virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+backend/venv/
+# Byte-compiled / optimized / DLL files
+*.so
+
+# LangChain / embeddings / vector DBs
+vectorstore/
+VECTOR_DB_PATH
+
+# FastAPI / uploads
+uploads/
+backend/uploads/
+
+# Logs
+*.log
+logs/
+
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.pnp.*
+.pnpm-debug.log
+
+# Vite build output
+dist/
+frontend/dist/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# dotenv
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Misc
+*.sqlite3
+*.db
+*.tgz
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Python virtualenv created by some tools
+.venv/
+
+# Local pip cache
+pip-log.txt
